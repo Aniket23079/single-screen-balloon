@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balloon Pop</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="section active">
+    <div class="badge">Balloon Pop Game</div>
+
+    <div class="section-title">🎈 Pop the Balloons!</div>
+
+    <div class="section-sub">
+      Tap every balloon and see how many you can pop!
+    </div>
+
+    <div class="score-display">
+      <span>Score: </span>
+      <span id="b-score">0</span>
+    </div>
+
+    <div class="balloon-stage" id="balloonStage">
+      <div class="confetti-wrap" id="confettiWrap"></div>
+    </div>
+
+    <div id="b-win" class="hidden win-box">
+      <div class="win-emoji">🎉</div>
+
+      <div class="win-title">
+        All Balloons Popped!
+      </div>
+
+      <div class="win-subtitle">
+        Awesome! You're a balloon-popping superhero! 🦸
+      </div>
+
+      <button class="big-btn btn-y" onclick="resetBalloons()">
+        🔄 Play Again
+      </button>
+    </div>
+
+    <button class="big-btn btn-d" onclick="resetBalloons()">
+      🔄 Reset Game
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
